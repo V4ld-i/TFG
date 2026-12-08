@@ -1,0 +1,23 @@
+<div class="login-container">
+  <form [formGroup]="form" (ngSubmit)="entrar()" class="login-card">
+    <h2>Iniciar sesión</h2>
+
+    <label for="usuario">Usuario</label>
+    <input id="usuario" type="text" formControlName="usuario" />
+    @if (form.controls.usuario.touched && form.controls.usuario.invalid) {
+      <small class="error">El usuario es obligatorio</small>
+    }
+
+    <label for="password">Contraseña</label>
+    <input id="password" type="password" formControlName="password" />
+    @if (form.controls.password.touched && form.controls.password.invalid) {
+      <small class="error">Mínimo 4 caracteres</small>
+    }
+
+    @if (error()) {
+      <p class="error">{{ error() }}</p>
+    }
+
+    <button type="submit">Entrar</button>
+  </form>
+</div>

@@ -1,0 +1,22 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #2f3e46;
+  color: white;
+}
+.main {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+.btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  background: #52796f;
+  color: white;
+}
+.btn-primary {
+  background: #354f52;
+}
